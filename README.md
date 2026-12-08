@@ -60,9 +60,9 @@ A neural network has an input layer, hidden layers and an output layer. Every ne
 
 | K-Means and elbow curve | DBSCAN point types |
 |---|---|
-| ![K-Means](Images/Q1_KMeans.png) | ![DBSCAN](Images/Q2_dbscan.png) |
+| ![K-Means](Images/Q1_KMeans.png) | ![DBSCAN](Images/Q2_DBSCAN.png) |
 | **Single vs complete linkage** | **Learning rate comparison** |
-| ![Dendrogram](Images/Q3_dendrogram.png) | ![Learning rate](Images/Q5_learning_rate.png) |
+| ![Dendrogram](Images/Q3_Dendrogram.png) | ![Learning rate](Images/Q5_Learning_Rate.png) |
 
 ## 📝 Summary
 Clustering discovers groups without being told the answers. K-Means is quick, hierarchical clustering is easy to read and DBSCAN copes with noise and odd shapes. Neural networks improve by predicting, measuring the error and correcting their weights, and the learning rate strongly affects how well this goes.
