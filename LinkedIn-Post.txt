@@ -1,1 +1,15 @@
+Just wrapped up Assignment 3 for my Machine Learning course, and it changed how I look at data. The task was to work through clustering and artificial neural networks, then explain both with real scenarios.
 
+From Clustering:
+- K-Means needs K chosen in advance. The elbow method and silhouette score helped me see how to pick it instead of guessing.
+- DBSCAN groups points by density, so it can find clusters of any shape and treat isolated points as noise. That is perfect for something like GPS complaint data, where K-Means would force every outlier into a group.
+
+From ANN and Backpropagation:
+- Backpropagation is the chain rule at work. The error at the output is sent backward so every weight learns how much it contributed to the mistake.
+- The learning rate matters a lot. Too high and the loss bounces around, too low and training crawls.
+
+Writing the explanations in my own words and drawing the diagrams made these ideas stick far better than just reading about them.
+
+Full assignment, diagrams and code are on my GitHub: https://github.com/tayyabsajjad76/AIC354-ML-Assignment
+
+#MachineLearning #Clustering #KMeans #DBSCAN #ArtificialNeuralNetworks #Backpropagation #ComputerScience
