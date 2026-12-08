@@ -80,7 +80,7 @@ AIC354-ML-Assignment/
 ├── Assignment-03.pdf
 ├── requirements.txt
 ├── code/
-│   └── make_figures.py
+│   └── figures.py
 └── Images/
 ```
 
