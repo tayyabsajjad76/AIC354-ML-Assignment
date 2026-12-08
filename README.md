@@ -60,7 +60,7 @@ A neural network has an input layer, hidden layers and an output layer. Every ne
 
 | K-Means and elbow curve | DBSCAN point types |
 |---|---|
-| ![K-Means](Images/Q1_kmeans.png) | ![DBSCAN](Images/Q2_dbscan.png) |
+| ![K-Means](Images/Q1_KMeans.png) | ![DBSCAN](Images/Q2_dbscan.png) |
 | **Single vs complete linkage** | **Learning rate comparison** |
 | ![Dendrogram](Images/Q3_dendrogram.png) | ![Learning rate](Images/Q5_learning_rate.png) |
 
