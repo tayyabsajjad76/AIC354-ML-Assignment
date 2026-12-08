@@ -5,7 +5,7 @@
 |---|---|
 | University | COMSATS University Islamabad, Sahiwal Campus |
 | Course | Machine Learning Fundamentals (AIC354) |
-| Instructor | Raheela Shahzadi |
+| Instructor | Mam Raheela Shahzadi |
 | Programme | SP24 BCS |
 | Student | Tayyab Sajjad – CIIT/SP24-BCS-046/SWL |
 
